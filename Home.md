@@ -20,12 +20,12 @@
 ## Funcionalidades
 ### Visualizar dados de skills do teste executado
     1. Mostrar análise de resultados sobre as skills nos testes executados: sucesso e falha;
-    2. Caso sucesso no item 1, apresentar funcionalidades das skills utilizadas;
+    2. Caso sucesso no item 1, apresentar funcionalidades das skills utilizadas e seus respectivos tempos;
     3. Caso falha no item 1, indicar o erro e interromper execução.
     - Responsáveis: Emanuel de Oliveira e Pedro Arthur
 
 ### Visualizar dados de velocidade do teste executado
-    1. Mostrar velocidade média dos robôs nos testes executados;
+    1. Mostrar velocidade média dos robôs nos testes executados por meio de gráficos;
     2. Indicar erro caso falte informação sobre a velocidade;
     - Responsáveis: Bernardo Ramalho e Debora Venturelli
 
