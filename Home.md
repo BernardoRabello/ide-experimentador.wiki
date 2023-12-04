@@ -32,3 +32,12 @@
 ## Política de Branching
     - Branch principal
     - Branch de desenvolvimento
+
+## Sprint 2
+### Dados de Skill
+    - Lê log de experimento e mostra os dados de skill com os tempos
+    - No momento lê log fixo de exemplo enquanto o banco de dados está vazio
+
+### Dados de Velocidade
+    - Lê log de experimento e desenha gráfico de velocidades médias
+    - No momento lê log fixo de exemplo enquanto o banco de dados está vazio
