@@ -35,9 +35,14 @@
 
 ## Sprint 2
 ### Dados de Skill
-    - Lê log de experimento e mostra os dados de skill com os tempos
-    - No momento lê log fixo de exemplo enquanto o banco de dados está vazio
+    1. Lê log de experimento e mostra os dados da skill/tempo do teste executado.
+    2. No momento, lê log fixo de exemplo enquanto o banco de dados está vazio.
+    - Responsáveis: Pedro Arthur e Emanuel de Oliveira
 
 ### Dados de Velocidade
-    - Lê log de experimento e desenha gráfico de velocidades médias
-    - No momento lê log fixo de exemplo enquanto o banco de dados está vazio
+    1. Lê log de experimento e desenha gráfico de velocidades médias.
+    2. No momento, lê log fixo de exemplo enquanto o banco de dados está vazio.
+    - Responsáveis: Bernardo Ramalho e Debora Venturelli
+
+### Testes
+    1. BDD foi mudado para inglês e os testes começaram a ser executados.
