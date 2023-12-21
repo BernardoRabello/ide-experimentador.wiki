@@ -48,12 +48,20 @@
     1. BDD foi mudado para inglês e os testes começaram a ser executados.
 
 ## Sprint 3
+### Ambiente
+    1. A gema SimpleCov foi instalada e mostrou cobertura de 90% das controllers.
+    2. A gema RubyCritic foi instalada para análise de complexidade.
+    3. Os BDDs com Cucumber foram implementados e testados.
+    4. A documentação com RDoc foi criada e detalhada.
+
 ### Dados de Skill
     1. O gráfico de skill foi implementado e mostra a execução das skills de acordo com o tempo de experimento.
-    2. Os testes em RSpec para o parser dos logs foi implementado.
-    3. A gema SimpleCov foi instalada e mostrou cobertura de 90% das controllers.
+    2. As informações agora são adquiridas no Banco de Dados.
+    3. Os testes em RSpec para o parser dos logs foi implementado.
+    - Responsável: Pedro Arthur
 
 ### Dados de velocidade
     1. O gráfico de velocidade foi aperfeiçoado contra bugs.
-    2. Cucumber para os dados de velocidade foi implementado.
-    
+    2. As informações agora são adquiridas no Banco de Dados.
+    3. Os testes em RSpec para o parser dos logs foi implementado.
+    - Responsável: Bernardo Rabello
