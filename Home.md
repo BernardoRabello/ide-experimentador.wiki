@@ -7,7 +7,7 @@
 - Emanuel de Oliveira Barbosa (211010403)
 - Pedro Arthur de Moura Neves (211055352)
 
-##RDoc:
+## RDoc:
 
 [link para o RDoc](https://drive.google.com/file/d/1nPM0DspzSOx9El0zpUkYJ_r_RAmJCWbv/view?usp=sharing)
 
