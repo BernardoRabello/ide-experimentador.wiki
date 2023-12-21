@@ -52,7 +52,7 @@
     1. A gema SimpleCov foi instalada e mostrou cobertura de 90% das controllers.
     2. A gema RubyCritic foi instalada para análise de complexidade.
     3. Os BDDs com Cucumber foram implementados e testados.
-    4. A documentação com RDoc foi criada e detalhada.
+    4. A documentação com RDoc foi criada e detalhada (class GraphController e class VelocityController).
 
 ### Dados de Skill
     1. O gráfico de skill foi implementado e mostra a execução das skills de acordo com o tempo de experimento.
